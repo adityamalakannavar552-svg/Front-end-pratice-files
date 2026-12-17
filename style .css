@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(197, 174, 117);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.card{
+    width: 200px;
+    background: white;
+    margin:50px auto;
+    padding: 20px;
+    border-top: 80px solid rgb(248, 7, 7);
+    border-radius: 20px;
+    box-shadow: 3px 3px 100px rgb(173, 167, 167);
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 5px solid gray;
+}
